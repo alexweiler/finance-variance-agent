@@ -1,1 +1,4 @@
+anthropic
 pyodbc
+python-dotenv
+streamlit
